@@ -6,7 +6,7 @@ Use this guide to prepare your **8–10 minute presentation** and **5-minute liv
 
 ## 1. Slide Outline (9 Slides — ~8–9 Minutes)
 
-1. **Title Slide** — Project name, course (`IT301`), Dr. Ahmed Ali Mohammed Warad, team member names & IDs.
+1. **Title Slide** — Project name, course (`IT301`), Dr. Ahmed Ali Mohammed Warad, team members (Nour Elsayed, Malak Mohamed, Shahd Fathy).
 2. **Problem Overview** — Why spreadsheets and manual lists cause duplicates, typos, and slow GPA calculation.
 3. **Proposed Solution** — Desktop Python app with normalized SQLite storage, automated validation, GPA calculation, and reporting.
 4. **System Features** — Dashboard, Student CRUD, Course CRUD, Enrollments & Grades, Transcripts/Rankings, CSV Import/Export.

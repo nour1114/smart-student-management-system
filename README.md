@@ -88,13 +88,11 @@ student_management_system/
 
 ## Team Members & Responsibilities
 
-*(Update Student IDs before submission, and adjust role assignments if your team splits tasks differently.)*
-
-| Member Name | Student ID | Primary Responsibilities |
-|---|---|---|
-| Nour Elsayed | `[ID]` | Database schema (`schema.sql`), `database.py`, OOP models (`models.py`), `config.py` |
-| Malak Mohamed | `[ID]` | Validation (`validators.py`), CRUD services (`services.py`), GPA & CSV reports (`reports.py`) |
-| Shahd Fathy | `[ID]` | Tkinter GUI (`gui/`), unit tests (`tests/test_system.py`), documentation & presentation |
+| Member Name | Primary Responsibilities |
+|---|---|
+| Nour Elsayed | Database schema (`schema.sql`), `database.py`, OOP models (`models.py`), `config.py` |
+| Malak Mohamed | Validation (`validators.py`), CRUD services (`services.py`), GPA & CSV reports (`reports.py`) |
+| Shahd Fathy | Tkinter GUI (`gui/`), unit tests (`tests/test_system.py`), documentation & presentation |
 
 ## AI Assistance Acknowledgment
 

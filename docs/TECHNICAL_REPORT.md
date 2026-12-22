@@ -13,9 +13,9 @@
 - **Project Title:** Smart Student Management System
 - **Instructor:** Dr. Ahmed Ali Mohammed Warad
 - **Group Members:**
-  - Nour Elsayed — `[Student ID]`
-  - Malak Mohamed — `[Student ID]`
-  - Shahd Fathy — `[Student ID]`
+  - Nour Elsayed
+  - Malak Mohamed
+  - Shahd Fathy
 - **Submission Date:** `[Date]`
 
 ---
