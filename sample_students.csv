@@ -1,0 +1,5 @@
+student_id,first_name,last_name,email,phone,department,level,status
+2026011,Ziad,Khaled,ziad.khaled@uni.edu.eg,01033445566,Software Engineering,3,Active
+2026012,Farah,Nasser,farah.nasser@uni.edu.eg,01177665544,Computer Science,2,Active
+2026013,Adam,Tarek,adam.tarek@uni.edu.eg,01255443322,Artificial Intelligence,3,Active
+2026001,Duplicate,Student,dup@uni.edu.eg,01000000000,Software Engineering,1,Active

@@ -1,0 +1,7 @@
+# This project uses only Python standard library modules:
+# - sqlite3 (database)
+# - tkinter / ttk (GUI)
+# - csv, pathlib, datetime, logging, dataclasses, unittest
+#
+# No third-party packages are required to run the application.
+# Python version required: 3.10 or newer (developed on 3.12).
