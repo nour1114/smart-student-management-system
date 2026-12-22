@@ -217,12 +217,21 @@ erDiagram
 | OOP | `Person` → `Student` inheritance, `Course`/`Enrollment`/`GradeRecord` dataclasses, `DatabaseManager`, GUI frames inheriting `ttk.Frame`. |
 
 ### GUI Screenshots
-*(Insert screenshots of your running app here before converting to PDF:)*
-1. Dashboard screen showing KPI cards and department/grade charts
-2. Students tab showing form, search bar, and table
-3. Courses tab
-4. Enrollments & Grades tab with live score preview
-5. Reports tab showing a student transcript and At-Risk filter
+
+#### 1. Dashboard (Academic Overview)
+![Dashboard Overview](04_Screenshots/01_dashboard.png)
+
+#### 2. Student Records Management
+![Student Records](04_Screenshots/02_students.png)
+
+#### 3. Course Catalog Management
+![Course Catalog](04_Screenshots/03_courses.png)
+
+#### 4. Enrollments & Grades
+![Enrollments and Grades](04_Screenshots/04_enrollments_grades.png)
+
+#### 5. Reports, Transcripts & Data Exchange
+![Reports and Data Exchange](04_Screenshots/05_reports_export.png)
 
 ---
 

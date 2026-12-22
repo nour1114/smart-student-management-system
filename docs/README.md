@@ -11,6 +11,11 @@ This directory contains the project architecture, database design, SRS, and scre
 - [Screenshot capture checklist](04_Screenshots/SCREENSHOT_CAPTURE_GUIDE.md)
 - [Features and limitations](05_Project_Reference/FEATURES_AND_LIMITATIONS.md)
 
-**Screenshot evidence:** this repository currently contains a capture guide, not fabricated screenshots. Capture the actual running Tkinter application and add the resulting images to `docs/04_Screenshots/`.
+**Screenshot evidence:**
+- [Dashboard](04_Screenshots/01_dashboard.png)
+- [Students](04_Screenshots/02_students.png)
+- [Courses](04_Screenshots/03_courses.png)
+- [Enrollments & Grades](04_Screenshots/04_enrollments_grades.png)
+- [Reports & Export](04_Screenshots/05_reports_export.png)
 
 The documentation describes the inspected project structure and should be checked against the final code before submission.

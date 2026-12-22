@@ -82,9 +82,28 @@ student_management_system/
 ├── tests/
 │   └── test_system.py       # Automated unittest suite
 └── docs/
+    ├── README.md                # Documentation index
     ├── TECHNICAL_REPORT.md      # Technical report draft + Mermaid diagrams
-    └── PRESENTATION_AND_VIVA.md # Presentation outline, demo script, viva prep
+    ├── PRESENTATION_AND_VIVA.md # Presentation outline, demo script, viva prep
+    └── 04_Screenshots/          # Application screenshots
 ```
+
+## Screenshots
+
+### Dashboard
+![Dashboard](docs/04_Screenshots/01_dashboard.png)
+
+### Students
+![Students](docs/04_Screenshots/02_students.png)
+
+### Courses
+![Courses](docs/04_Screenshots/03_courses.png)
+
+### Enrollments & Grades
+![Enrollments and Grades](docs/04_Screenshots/04_enrollments_grades.png)
+
+### Reports & Export
+![Reports and Export](docs/04_Screenshots/05_reports_export.png)
 
 ## Team Members & Responsibilities
 
