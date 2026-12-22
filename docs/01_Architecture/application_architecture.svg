@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6" fill="#526b82"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#17324d}.box{stroke:#294766;stroke-width:2;rx:14}.t{font-size:21px;font-weight:bold}.s{font-size:16px}.arr{stroke:#526b82;stroke-width:2.5;fill:none;marker-end:url(#a)}</style>
+<text x="550" y="42" text-anchor="middle" class="t" font-size="27">Smart Student Management System | Architecture</text>
+<rect class="box" x="370" y="75" width="360" height="65" fill="#f3f6fa"/><text x="550" y="115" text-anchor="middle" class="t">Academic Staff / User</text>
+<path class="arr" d="M550 140 V180"/>
+<rect class="box" x="180" y="180" width="740" height="105" fill="#dcebfa"/><text x="550" y="215" text-anchor="middle" class="t">Presentation Layer | Tkinter GUI</text><text x="550" y="250" text-anchor="middle" class="s">Dashboard • Students • Courses • Enrollments • Reports</text>
+<path class="arr" d="M550 285 V335"/>
+<rect class="box" x="180" y="335" width="740" height="95" fill="#e4f4ea"/><text x="550" y="372" text-anchor="middle" class="t">Application / Service Layer</text><text x="550" y="402" text-anchor="middle" class="s">Business rules • GPA calculations • Report preparation</text>
+<path class="arr" d="M550 430 V475"/>
+<rect class="box" x="80" y="475" width="280" height="105" fill="#fff1d6"/><text x="220" y="515" text-anchor="middle" class="t">Validation &amp; Models</text><text x="220" y="545" text-anchor="middle" class="s">validators.py • models.py</text>
+<rect class="box" x="410" y="475" width="280" height="105" fill="#fce6e6"/><text x="550" y="515" text-anchor="middle" class="t">Database Access</text><text x="550" y="545" text-anchor="middle" class="s">DatabaseManager / SQL</text>
+<rect class="box" x="740" y="475" width="280" height="105" fill="#e9e1f7"/><text x="880" y="515" text-anchor="middle" class="t">SQLite Storage</text><text x="880" y="545" text-anchor="middle" class="s">students • courses • enrollments • grades</text>
+<path class="arr" d="M360 527 H410"/><path class="arr" d="M690 527 H740"/>
+<text x="550" y="635" text-anchor="middle" class="s">Logical view. Verify module names and responsibilities against the final implementation.</text>
+</svg>
