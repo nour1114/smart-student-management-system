@@ -116,3 +116,9 @@ student_management_system/
 ## AI Assistance Acknowledgment
 
 In accordance with Section 13 of the IT301 project guidelines, AI assistance was used during development to help structure the initial codebase, refine validation and reporting logic, and draft technical documentation. Before final submission, all team members should review, test, customize, and verify every module so they can explain and modify the implementation during the project discussion.
+
+
+
+
+
+fork and pull request sumbission
